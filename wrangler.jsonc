@@ -9,10 +9,7 @@
   "routes": [
     { "pattern": "git.littledivy.com", "custom_domain": true }
   ],
-  "limits": {
-    // pack indexing of a large push is CPU-bound; 5 minutes is the paid-plan max
-    "cpu_ms": 300000
-  },
+
   "durable_objects": {
     "bindings": [
       { "name": "REPO", "class_name": "RepoCell" },
