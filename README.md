@@ -1,5 +1,7 @@
 # dgit
 
+# FORK OF [durable-git](https://github.com/littledivy/durable-git)
+
 Durable **git**.
 
 dgit is a git server for Cloudflare Workers and for your own machines
@@ -142,7 +144,3 @@ comma-separated tokens; `MAX_PUSH_MB` caps a single push. Setting
 `SHA1DC=1` screens every pushed object for a SHA-1 collision attack on
 ingest; by default objects are hashed with native SHA-1 — the same
 object ids, without the check.
-
-## Contributions
-
-Pull requests are disabled. Send a `git format-patch` attachment to [me@littledivy.com](mailto:me@littledivy.com).
