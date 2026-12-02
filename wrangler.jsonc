@@ -7,7 +7,7 @@
   "main": "src/index.ts",
   "compatibility_date": "2026-08-01",
   "routes": [
-    { "pattern": "git.littledivy.com", "custom_domain": true }
+    { "pattern": "git.shubhambalwan.tech", "custom_domain": true }
   ],
 
   "durable_objects": {
@@ -24,9 +24,9 @@
   // Remove this binding to fall back to the SQLite-only path (as on celld).
 
   "vars": {
-    "SITE_NAME": "git.littledivy.com",
-    "SITE_DESC": "a fast webinterface for the git dscm, on Cloudflare",
-    "SITE_OWNER": "divy"
+    "SITE_NAME": "git self hosted",
+    "SITE_DESC": "git server hosted on Cloudflare Worker",
+    "SITE_OWNER": "shubham balwan"
   }
   // Push auth: run `wrangler secret put GIT_TOKEN` (use .dev.vars locally).
 }
