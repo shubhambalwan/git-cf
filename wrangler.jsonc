@@ -24,8 +24,8 @@
   // Remove this binding to fall back to the SQLite-only path (as on celld).
 
   "vars": {
-    "SITE_NAME": "git self hosted",
-    "SITE_DESC": "git server hosted on Cloudflare Worker",
+    "SITE_NAME": "Git",
+    "SITE_DESC": "code archive by shubham balwan",
     "SITE_OWNER": "shubham balwan"
   }
   // Push auth: run `wrangler secret put GIT_TOKEN` (use .dev.vars locally).
