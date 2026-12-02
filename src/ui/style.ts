@@ -29,6 +29,10 @@ export const CSS = `
   --cl-magenta-8:   hsl(320, 61%, 80%);
 }
 
+* {
+    font-family: "Iosevka Nerd Font", monospace !important;
+}
+
 body {
 	color: var(--cl-white);
 	background: var(--cl-gray-0);
