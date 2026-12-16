@@ -999,6 +999,11 @@ div#cgit select:focus {
 	border-color: var(--cl-orange-6);
 }
 
+div#cgit a:hover {
+	color: var(--cl-black) !important;
+	background-color: var(--cl-magenta-7);
+}
+
 div#cgit table#header td.sub.right {
   text-align: right;
   padding-right: 10px;
@@ -1020,10 +1025,5 @@ div#cgit a.github-link svg {
 
 div#cgit a.github-link:hover {
   color: var(--cl-orange-6);
-}
-
-div#cgit a:hover {
-	color: var(--cl-black) !important;
-	background-color: var(--cl-magenta-7);
 }
 `;
