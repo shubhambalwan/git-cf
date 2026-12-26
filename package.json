@@ -1,3 +1,4 @@
+
 {
   "name": "durable-git",
   "version": "0.0.8",
@@ -28,7 +29,9 @@
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "theme:generate": "node scripts/generate-theme.mjs",
+    "build": "npm run theme:generate && npm run typecheck"
   },
   "dependencies": {
     "pako": "^2.1.0"
@@ -40,8 +43,4 @@
     "wrangler": "^4.0.0"
   }
 }
-{
-  "scripts": {
-    "theme:generate": "node scripts/generate-theme.mjs"
-  }
-}
+
