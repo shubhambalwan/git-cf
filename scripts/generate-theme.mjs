@@ -14,6 +14,7 @@ if (!match) {
 const selected = match[1];
 
 const allowed = [
+  "dacctal",
   "ember-haze",
   "violet-meadow",
   "afterglow",
