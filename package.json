@@ -40,3 +40,8 @@
     "wrangler": "^4.0.0"
   }
 }
+{
+  "scripts": {
+    "theme:generate": "node scripts/generate-theme.mjs"
+  }
+}
