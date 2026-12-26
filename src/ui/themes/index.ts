@@ -1,4 +1,4 @@
-import dacctal from "./dacctal";
+import { theme as dacctal } from "./dacctal";
 import { theme as emberHaze } from "./ember-haze";
 import { theme as violetMeadow } from "./violet-meadow";
 import { theme as afterglow } from "./afterglow";
