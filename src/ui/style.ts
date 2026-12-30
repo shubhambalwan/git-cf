@@ -1011,24 +1011,6 @@ div#cgit table#header td.sub.right {
   padding-right: 10px;
 }
 
-div#cgit a.github-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  color: var(--cl-gray-7);
-  text-decoration: none;
-}
-
-div#cgit a.github-link svg {
-  width: 16px;
-  height: 16px;
-  vertical-align: middle;
-}
-
-div#cgit a.github-link:hover {
-  color: var(--cl-orange-6);
-}
-
 div#cgit a.tangled-link,
 div#cgit a.github-link {
   display: inline-flex;
@@ -1042,12 +1024,19 @@ div#cgit a.tangled-link {
   margin-right: 12px;
 }
 
-div#cgit a.tangled-link img,
+div#cgit a.tangled-link .tangled-icon,
 div#cgit a.github-link svg {
   display: inline-block;
+  flex: 0 0 16px;
   width: 16px;
   height: 16px;
   vertical-align: middle;
+}
+
+div#cgit a.tangled-link .tangled-icon {
+  background-color: currentColor;
+  -webkit-mask: url('https://assets.tangled.network/tangled_dolly_face_only_white_on_trans.svg') center / contain no-repeat;
+  mask: url('https://assets.tangled.network/tangled_dolly_face_only_white_on_trans.svg') center / contain no-repeat;
 }
 
 div#cgit a.tangled-link:hover,
