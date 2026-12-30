@@ -204,7 +204,7 @@ ${atom}
 <td class='main'>
 <a href='/'>${esc(o.site)}</a>${crumb}
 </td>
-${switcher}
+${switcher || "<td></td>"}
 </tr>
 <tr>
   <td class='sub'>${esc(headerDescription)}</td>
@@ -298,4 +298,5 @@ export function errorPage(
     status
   );
 }
+
 
