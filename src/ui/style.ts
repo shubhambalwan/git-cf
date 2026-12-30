@@ -1009,33 +1009,43 @@ div#cgit a:hover {
 div#cgit table#header td.sub.right {
   text-align: right;
   padding-right: 10px;
+  white-space: nowrap;
+  vertical-align: middle;
 }
 
 div#cgit a.tangled-link,
 div#cgit a.github-link {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 6px;
+  margin: 0;
+  padding: 0;
+  background: transparent !important;
   color: var(--cl-gray-7);
+  font-size: inherit;
+  line-height: 1.2;
   text-decoration: none;
+  white-space: nowrap;
+  vertical-align: middle;
 }
 
 div#cgit a.tangled-link {
   margin-right: 12px;
 }
 
-div#cgit a.tangled-link .tangled-icon,
+div#cgit a.tangled-link svg,
 div#cgit a.github-link svg {
-  display: inline-block;
+  display: block;
   flex: 0 0 16px;
   width: 16px;
   height: 16px;
-  vertical-align: middle;
 }
 
 div#cgit a.tangled-link:hover,
 div#cgit a.github-link:hover {
   color: var(--cl-orange-6);
+  background: transparent !important;
 }
 `;
 
