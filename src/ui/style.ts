@@ -1050,4 +1050,12 @@ div#cgit a.github-link:hover {
   color: var(--cl-orange-6) !important;
   background: transparent !important;
 }
+
+div#cgit a.github-link .github-icon {
+  display: inline-block;
+  font-family: "Iosevka Nerd Font", monospace !important;
+  font-size: 16px;
+  line-height: 1;
+  vertical-align: middle;
+}
 `;
