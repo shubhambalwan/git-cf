@@ -1033,12 +1033,6 @@ div#cgit a.github-link svg {
   vertical-align: middle;
 }
 
-div#cgit a.tangled-link .tangled-icon {
-  background-color: currentColor;
-  -webkit-mask: url('https://assets.tangled.network/tangled_dolly_face_only_white_on_trans.svg') center / contain no-repeat;
-  mask: url('https://assets.tangled.network/tangled_dolly_face_only_white_on_trans.svg') center / contain no-repeat;
-}
-
 div#cgit a.tangled-link:hover,
 div#cgit a.github-link:hover {
   color: var(--cl-orange-6);
