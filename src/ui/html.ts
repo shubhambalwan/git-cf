@@ -209,6 +209,18 @@ ${switcher}
 <tr>
   <td class='sub'>${esc(headerDescription)}</td>
   <td class='sub right'>
+    <a class='tangled-link'
+       href='https://tangled.org/shubhambalwan.tngl.sh'
+       target='_blank'
+       rel='noopener noreferrer'
+       aria-label='Tangled profile'>
+      <img
+        src='https://assets.tangled.network/tangled_dolly_face_only_white_on_trans.svg'
+        alt=''
+        aria-hidden='true'/>
+      Tangled
+    </a>
+
     <a class='github-link'
        href='https://github.com/shubhambalwan'
        target='_blank'
@@ -219,7 +231,7 @@ ${switcher}
       </svg>
       GitHub
     </a>
-  </td>
+  </td> 
 </tr>
 </table>
 
