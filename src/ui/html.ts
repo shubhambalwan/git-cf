@@ -210,7 +210,7 @@ ${switcher}
   <td class='sub'>${esc(headerDescription)}</td>
   <td class='sub right'>
     <a class='tangled-link'
-       href='https://tangled.org/YOUR_HANDLE'
+       href='https://tangled.org/shubhambalwan.tngl.sh'
        target='_blank'
        rel='noopener noreferrer'
        aria-label='Tangled profile'>
