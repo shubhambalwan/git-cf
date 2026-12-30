@@ -1034,18 +1034,20 @@ div#cgit a.tangled-link {
   margin-right: 12px;
 }
 
-div#cgit a.tangled-link svg,
-div#cgit a.github-link svg {
-  display: block;
+div#cgit a.tangled-link .tangled-icon {
+  display: inline-block;
   flex: 0 0 16px;
   width: 16px;
-  height: 16px;
+  font-family: "Iosevka Nerd Font", monospace !important;
+  font-size: 16px;
+  line-height: 1;
+  text-align: center;
+  vertical-align: middle;
 }
 
 div#cgit a.tangled-link:hover,
 div#cgit a.github-link:hover {
-  color: var(--cl-orange-6);
+  color: var(--cl-orange-6) !important;
   background: transparent !important;
 }
 `;
-
