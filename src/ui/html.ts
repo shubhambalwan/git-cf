@@ -210,14 +210,11 @@ ${switcher}
   <td class='sub'>${esc(headerDescription)}</td>
   <td class='sub right'>
     <a class='tangled-link'
-       href='https://tangled.org/shubhambalwan.tngl.sh'
+       href='https://tangled.org/YOUR_HANDLE'
        target='_blank'
        rel='noopener noreferrer'
        aria-label='Tangled profile'>
-      <img
-        src='https://assets.tangled.network/tangled_dolly_face_only_white_on_trans.svg'
-        alt=''
-        aria-hidden='true'/>
+      <span class='tangled-icon' aria-hidden='true'></span>
       Tangled
     </a>
 
@@ -298,3 +295,4 @@ export function errorPage(
     status
   );
 }
+
