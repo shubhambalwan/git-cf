@@ -214,7 +214,10 @@ ${switcher}
        target='_blank'
        rel='noopener noreferrer'
        aria-label='Tangled profile'>
-      <span class='tangled-icon' aria-hidden='true'></span>
+      <svg class='tangled-icon' viewBox='0 0 24 24' fill='none' aria-hidden='true'>
+        <path d='M7.2 7.2c2.1-2.1 5.5-2.1 7.6 0l2 2c2.1 2.1 2.1 5.5 0 7.6s-5.5 2.1-7.6 0l-2-2c-2.1-2.1-2.1-5.5 0-7.6Z' stroke='currentColor' stroke-width='2' stroke-linecap='round'/>
+        <path d='m8.1 15.9 7.8-7.8M6.2 12h3.1m5.4 0h3.1' stroke='currentColor' stroke-width='2' stroke-linecap='round'/>
+      </svg>
       Tangled
     </a>
 
